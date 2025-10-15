@@ -64,6 +64,7 @@ team.show_members()
 project = Project()
 project.create_project("UAV Detectron", team)
 
+
 user1.create_task(project, "Find best model")
 user2.create_task(project, "Setup Environment")
 user3.create_task(project, "Optimization")
